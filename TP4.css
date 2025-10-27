@@ -1,0 +1,72 @@
+#contenu{
+    display: grid;
+    grid-template-rows: repeat(4,1fr);
+    grid-template-rows: 1fr;
+    background-color: white;
+   
+}
+#i1{
+    background-color: orangered;
+    height: 70px;
+    margin-bottom: 10px;
+}
+
+#i2{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: 1fr;
+    height: 500px;
+    gap: 10px;
+    
+}
+#i21{
+    background-color: green;
+    width:25vw;
+    margin-bottom: 10px;
+}
+#i22{
+    display: grid;
+    grid-template-rows: 80% 48%;
+    grid-template-columns: 1fr;
+    background-color: white;
+    width:50vw ;
+   
+    margin-bottom: 10px;
+}
+#bleu{
+    display: grid;
+    grid-template-columns: 25% 25% 25% 25%;
+    grid-template-rows: 1fr;
+    
+     
+     height: 98% ;
+    
+}
+.bar{
+    background-color: blue;
+    gap: 20px;
+    width: 95%;
+    height: auto;
+}
+#mauve{
+    background-color: blueviolet;
+    height:42%;
+    
+}
+#i23{
+    background-color: green;
+    width:25vw;
+    margin-bottom: 10px;
+    
+}
+
+#i3{
+    background-color: brown;
+    height: 100px;
+    margin-bottom: 10px;
+}
+#i4{
+    background-color: gray;
+    height: 100px;
+    margin-bottom: 10px;
+} 

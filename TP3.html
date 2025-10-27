@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #contenu1{
+            display: grid;
+            grid-template-columns:repeat(2,1fr) ;
+            grid-template-rows: 1fr;
+           
+        }
+        #contenu{
+            display: grid;
+            grid-template-columns:repeat(3,1fr) ;
+            grid-template-rows: 1fr;
+        }
+        #contenu3{
+            display: grid;
+            grid-template-columns:repeat(4,1fr) ;
+            grid-template-rows: 1fr;
+        }
+        #contenu4{
+            display: grid;
+            grid-template-columns: repeat(2,1fr);
+            grid-template-rows: 1fr;
+        }
+        #i10{
+            background-color: rgb(182, 211, 124);
+            height: 110px;
+          
+            border-radius:15px;
+            margin-right: 50px ;
+            padding: 150px;
+
+        }
+        #i11{
+            background-color: rgb(132, 176, 227);
+            height: 110px;
+        
+            border-radius:15px;
+            margin-left: 3px ;
+        }
+        #i6,#i7,#i8,#i9{
+            background-color:rgb(28, 159, 191);
+            height: 130px;
+            margin-left: 3px;
+            margin-bottom: 16px;
+        }
+        #i4,#i5{
+            background-color:gainsboro;
+            height: 150px;
+            margin-left: 10px;
+            margin-bottom: 16px;
+        }
+        #i1,#i2,#i3{
+            background-color: red;
+            height: 200px;
+            margin-left: 10px;
+        }
+        fieldset{
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <fieldset>
+        <div id="contenu1">
+            <div id="i4"></div>
+            <div id="i5"></div>
+        </div>
+    </fieldset>
+    <fieldset >
+        <div id="contenu">
+            <div id="i1"></div>
+            <div id="i2"></div>
+            <div id="i3"></div>
+        </div>
+    </fieldset>
+    <fieldset >
+        <div id="contenu3">
+            <div id="i6"></div>
+            <div id="i7"></div>
+            <div id="i8"></div>
+            <div id="i9"></div>
+        </div>
+    </fieldset>
+    <fieldset >
+        <div id="contenu4">
+            <div id="i10"></div>
+            <div id="i11"></div>
+
+        </div>
+    </fieldset>
+    
+</body>
+</html>

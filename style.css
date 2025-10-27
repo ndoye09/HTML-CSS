@@ -1,0 +1,104 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    padding: 20px;
+}
+
+.body-container {
+    position: relative;
+    padding-top: 20px;
+}
+
+.body-label {
+    position: absolute;
+    top: 0;
+    left: 0;
+    font-weight: bold;
+    color: #333;
+}
+
+.main-layout {
+    border: 1px solid #333;
+    display: flex;
+    background-color: #d6e7f5;
+    min-height: 450px;
+}
+
+.aside {
+    width: 30%;
+    padding: 20px;
+    position: relative;
+}
+
+.aside-label {
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.aside-content {
+    border: 1px solid #333;
+    height: 400px;
+}
+
+.section {
+    width: 70%;
+    padding: 20px;
+    position: relative;
+}
+
+.section-label {
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.section-content {
+    border: 1px solid #333;
+    height: 400px;
+    padding: 20px;
+}
+
+.header {
+    margin-bottom: 20px;
+}
+
+.header-label {
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.header-content {
+    border: 1px solid #333;
+    height: 40px;
+    background-color: #d6e7f5;
+}
+
+.articles {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.article {
+    flex: 1;
+}
+
+.article-label {
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.article-content {
+    border: 1px solid #333;
+    height: 230px;
+    background-color: #d6e7f5;
+}

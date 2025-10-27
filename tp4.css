@@ -1,0 +1,37 @@
+body{
+    background-color: rgb(245, 235, 151);
+    margin: 10px;
+    padding: 0px;
+}
+.monh1{
+background-color: red; 
+color: black;
+border: 2px solid black; 
+text-align: center; 
+margin: 100px auto;
+width: 600px;
+padding: 10px;
+display: inline_block;
+
+}
+h2{
+color: blueviolet;
+background-color: rgb(216, 161, 21);
+margin: 20px;
+border: 2px solid rgb(92, 30, 150); 
+
+}
+h1{
+    color: blueviolet;
+background-color: rgb(216, 161, 21);
+margin: 20px;
+border: 2px solid rgb(92, 30, 150); 
+}
+section h2{
+    border: none;
+
+}
+.p1::first-letter{
+    color: red;
+
+}

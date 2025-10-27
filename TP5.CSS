@@ -1,0 +1,104 @@
+#i1{
+  display: grid;
+  grid-template-rows: repeat(3,1fr);
+  height:100% ;
+  width: 100%;
+}
+#l1{
+  display: grid;
+  grid-template-columns: 25% 50% 22%;
+  grid-template-rows: 1fr;
+   height: 100%;
+   width: 100%;
+   gap: 10px;
+   margin-bottom: 10px;
+}
+#e1{
+     background-color: rgb(219, 214, 214);
+     height: 50px;
+     
+     
+}
+#e2{
+  background-color: rgb(197, 197, 59);
+  height: 50px;
+  
+}
+#e3{
+  background-color: rgb(219, 214, 214);
+  height: 50px;
+ 
+}
+#l2{
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: 1fr;
+  background-color: green;
+  margin-bottom: 10px;
+}
+#l3{
+  display: grid;
+  grid-template-columns: 45% 30% 25%;
+  grid-template-rows: 1fr;
+  height: 100%;
+  width: 100%;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+#e31{
+  background-color: rgb(17, 39, 39);
+  height: 50px;
+}
+#e32{
+  background-color: white;
+  height: 50px;
+}
+#e33{
+  display: grid;
+  grid-template-columns: 30% 30% 30%;
+  grid-template-rows: 1fr;
+
+  height: 50px;
+  
+}
+.bar{
+  gap:15px;
+  background-color: rgb(12, 138, 138);
+  width: 95%;
+ 
+}
+#i2{
+  display: grid;
+  grid-template-columns: 25% 25% 25% 25%;
+  grid-template-rows: 25% 25% 25% 25%;
+  height: 100%;
+  width: 100%;
+}
+#c1{
+  display: grid;
+  grid-template-columns: 25% 25% 25% 25%;
+  grid-template-rows: 1fr;
+  height: 100%;
+  width: 100%;
+  gap: 10px;
+ 
+}
+.bleu{
+  background-color: rgb(70, 70, 189);
+  height: 100px;
+  width: 100px;
+  gap: 10px;
+}
+.mauve{
+  background-color: blueviolet;
+  height: 100px;
+  width: 100px;
+}
+#c2{
+  display: grid;
+  grid-template-columns: 25% 25% 25% 25%;
+  grid-template-rows: 1fr;
+  height: 100%;
+  width: 100%;
+  gap: 10px;
+}
